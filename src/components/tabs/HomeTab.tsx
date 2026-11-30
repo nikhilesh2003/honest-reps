@@ -371,13 +371,13 @@ export function HomeTab({
       </div>
 
       {/* Hero Effort Card + 7-Day Rolling Bars */}
-      <div className="apple-card p-5 space-y-5 relative">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 rounded-[20px] overflow-hidden"
-        >
-          <div className="absolute -top-16 -left-16 w-56 h-56 rounded-full bg-[#30d158]/12 blur-3xl" />
-        </div>
+      <div
+        className="apple-card p-5 space-y-5 relative"
+        style={{
+          backgroundImage:
+            "radial-gradient(circle at 18% 12%, rgba(48, 209, 88, 0.09) 0%, rgba(48, 209, 88, 0) 58%)",
+        }}
+      >
         <div className="relative flex items-start justify-between gap-3">
           <div>
             <div className="apple-section-label">Effort</div>
@@ -514,15 +514,15 @@ export function HomeTab({
 
                 const trackGlowClass = isToday
                   ? isCal
-                    ? "ring-1 ring-amber-400/80 shadow-[0_0_22px_rgba(255,159,10,0.42)]"
-                    : "ring-1 ring-[#30d158]/80 shadow-[0_0_22px_rgba(48,209,88,0.45)]"
+                    ? "ring-1 ring-[#ff9f0a]/80 shadow-[0_0_14px_rgba(255,159,10,0.34)]"
+                    : "ring-1 ring-[#30d158]/80 shadow-[0_0_14px_rgba(48,209,88,0.34)]"
                   : isScored
-                  ? "ring-1 ring-[#30d158]/55 shadow-[0_0_18px_rgba(48,209,88,0.34)]"
+                  ? "ring-1 ring-[#30d158]/55 shadow-[0_0_12px_rgba(48,209,88,0.24)]"
                   : isCal
-                  ? "ring-1 ring-amber-400/55 shadow-[0_0_18px_rgba(255,159,10,0.34)]"
+                  ? "ring-1 ring-[#f97316]/55 shadow-[0_0_12px_rgba(249,115,22,0.24)]"
                   : day.isRest
-                  ? "ring-1 ring-[#30d158]/30 shadow-[0_0_14px_rgba(48,209,88,0.18)]"
-                  : "ring-1 ring-[#30d158]/22 shadow-[0_0_12px_rgba(48,209,88,0.14)]";
+                  ? "ring-1 ring-[#30d158]/30 shadow-[0_0_10px_rgba(48,209,88,0.14)]"
+                  : "ring-1 ring-[#30d158]/22 shadow-[0_0_8px_rgba(48,209,88,0.1)]";
 
                 return (
                   <div key={day.date} className="flex flex-col items-center gap-1.5">
@@ -530,13 +530,13 @@ export function HomeTab({
                       className={`text-[11px] font-medium leading-none ${
                         isToday
                           ? isCal
-                            ? "text-amber-400 font-semibold glow-amber"
-                            : "text-[#30d158] font-semibold glow-score"
+                            ? "text-[#ff9f0a] font-semibold"
+                            : "text-[#30d158] font-semibold"
                           : isScored
-                          ? "text-[#30d158]/90 glow-score"
+                          ? "text-[#30d158]"
                           : isCal
-                          ? "text-amber-400/90 glow-amber"
-                          : "text-[#a1a1a6] glow-score"
+                          ? "text-[#f97316]"
+                          : "text-[#86868b]"
                       }`}
                     >
                       {day.dayLetter}
@@ -563,7 +563,7 @@ export function HomeTab({
                     >
                       {isScored ? (
                         <div
-                          className="w-full rounded-[9px] flex items-start justify-center pt-1.5 transition-all duration-500 shadow-[0_0_14px_rgba(48,209,88,0.45)]"
+                          className="w-full rounded-[9px] flex items-start justify-center pt-1.5 transition-all duration-500"
                           style={{
                             height: `${heightPct}%`,
                             backgroundColor: fillColor,
@@ -573,7 +573,7 @@ export function HomeTab({
                             className={`text-[10px] font-semibold tabular-nums leading-none ${
                               (day.effortScore ?? 0) >= 45 || isToday
                                 ? "text-black"
-                                : "text-[#dcfce7]"
+                                : "text-white"
                             }`}
                           >
                             {day.effortScore}
@@ -581,7 +581,7 @@ export function HomeTab({
                         </div>
                       ) : isCal ? (
                         <div
-                          className="w-full rounded-[9px] flex items-start justify-center pt-1.5 transition-all duration-500 shadow-[0_0_14px_rgba(255,159,10,0.45)]"
+                          className="w-full rounded-[9px] flex items-start justify-center pt-1.5 transition-all duration-500"
                           style={{
                             height: `${heightPct}%`,
                             backgroundColor: fillColor,
@@ -591,7 +591,7 @@ export function HomeTab({
                             className={`text-[10px] font-semibold tabular-nums leading-none ${
                               (day.effortScore ?? 0) >= 75
                                 ? "text-black"
-                                : "text-amber-100"
+                                : "text-white"
                             }`}
                           >
                             {day.effortScore ?? "Est"}
@@ -610,13 +610,13 @@ export function HomeTab({
                       className={`text-[10px] leading-none tabular-nums truncate max-w-full ${
                         isToday
                           ? isCal
-                            ? "text-amber-400 font-semibold glow-amber"
-                            : "text-[#30d158] font-semibold glow-score"
+                            ? "text-[#ff9f0a] font-semibold"
+                            : "text-[#30d158] font-semibold"
                           : isScored
-                          ? "text-[#30d158]/80"
+                          ? "text-[#30d158]/85"
                           : isCal
-                          ? "text-amber-400/80"
-                          : "text-[#636366]"
+                          ? "text-[#f97316]/85"
+                          : "text-[#86868b]"
                       }`}
                     >
                       {isToday && dayShift === 0 ? "Today" : day.date.slice(8)}

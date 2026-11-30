@@ -11,28 +11,28 @@
   --text-secondary: #86868b;
   --text-muted: #525257;
 
-  /* Matte Green Contribution Ramp (Pitch Black OLED Dark Mode) */
+  /* Standardized 5-Step Green Effort Ramp (Identical in Dark & Light Mode) */
   --effort-nolog: #0b0b0e;
-  --effort-nolog-border: rgba(255, 255, 255, 0.05);
-  --effort-very-low: #103820;
-  --effort-low: #175c31;
-  --effort-steady: #228b46;
-  --effort-high: #2ab356;
+  --effort-nolog-border: rgba(255, 255, 255, 0.06);
+  --effort-very-low: #166534;
+  --effort-low: #15803d;
+  --effort-steady: #16a34a;
+  --effort-high: #22c55e;
   --effort-very-high: #30d158;
-  --effort-calibrating: #d97706;
-  --effort-rest: #141418;
+  --effort-calibrating: #f97316;
+  --effort-rest: #1c1c20;
 
-  /* 5-Step Warm Amber Ramp for Estimated (Calibrating) Efforts */
-  --est-very-low: #3b1d06;
-  --est-low: #6c300d;
-  --est-steady: #a34811;
-  --est-high: #d96318;
+  /* Standardized 5-Step Calibrating Orange Ramp (Identical in Dark & Light Mode) */
+  --est-very-low: #9a3412;
+  --est-low: #c2410c;
+  --est-steady: #ea580c;
+  --est-high: #f97316;
   --est-very-high: #ff9f0a;
 
   --accent: #30d158;
 }
 
-/* Apple Light Mode Theme (iOS Grouped Background + Pure White Cards) */
+/* Apple Light Mode Theme — Same Standard Accent & Effort Colors */
 html[data-theme="light"] {
   --bg-black: #f2f2f7;
   --bg-card: #ffffff;
@@ -44,23 +44,23 @@ html[data-theme="light"] {
   --text-secondary: #6e6e73;
   --text-muted: #8e8e93;
 
-  --effort-nolog: #ebedf0;
-  --effort-nolog-border: rgba(0, 0, 0, 0.04);
-  --effort-very-low: #a7f3bc;
-  --effort-low: #4ade80;
-  --effort-steady: #22c55e;
-  --effort-high: #16a34a;
-  --effort-very-high: #15803d;
-  --effort-calibrating: #d97706;
+  --effort-nolog: #e5e7eb;
+  --effort-nolog-border: rgba(0, 0, 0, 0.06);
+  --effort-very-low: #166534;
+  --effort-low: #15803d;
+  --effort-steady: #16a34a;
+  --effort-high: #22c55e;
+  --effort-very-high: #30d158;
+  --effort-calibrating: #f97316;
   --effort-rest: #d1d5db;
 
-  --est-very-low: #fed7aa;
-  --est-low: #fdba74;
-  --est-steady: #fb923c;
+  --est-very-low: #9a3412;
+  --est-low: #c2410c;
+  --est-steady: #ea580c;
   --est-high: #f97316;
-  --est-very-high: #ea580c;
+  --est-very-high: #ff9f0a;
 
-  --accent: #248a3d;
+  --accent: #30d158;
 }
 
 * {
@@ -366,7 +366,7 @@ html[data-theme="light"] .text-\[\#525257\] {
 }
 html[data-theme="light"] .text-\[\#10e760\],
 html[data-theme="light"] .text-\[\#30d158\] {
-  color: #15803d !important;
+  color: #16a34a !important;
 }
 html[data-theme="light"] .border-white\/\[0\.04\],
 html[data-theme="light"] .border-white\/\[0\.05\],
@@ -407,8 +407,8 @@ html[data-theme="light"] a.bg-white {
 }
 html[data-theme="light"] .bg-\[\#10e760\],
 html[data-theme="light"] .bg-\[\#30d158\] {
-  background-color: #248a3d !important;
-  color: #ffffff !important;
+  background-color: #30d158 !important;
+  color: #000000 !important;
 }
 html[data-theme="light"] .text-black {
   color: #ffffff !important;

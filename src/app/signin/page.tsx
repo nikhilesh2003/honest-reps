@@ -54,11 +54,13 @@ export default function SignInPage() {
   };
 
   return (
-    <div className="min-h-screen bg-black relative overflow-hidden flex flex-col items-center justify-center px-6 py-12 pt-safe pb-safe">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 rounded-full bg-[#30d158]/15 blur-[90px]"
-      />
+    <div
+      className="min-h-screen bg-black relative overflow-hidden flex flex-col items-center justify-center px-6 py-12 pt-safe pb-safe"
+      style={{
+        backgroundImage:
+          "radial-gradient(circle at 50% 22%, rgba(48, 209, 88, 0.12) 0%, rgba(48, 209, 88, 0) 50%)",
+      }}
+    >
       <div className="relative w-full max-w-[360px] space-y-8 text-center">
         {/* Hero */}
         <div className="space-y-3">

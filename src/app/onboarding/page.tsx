@@ -143,11 +143,13 @@ export default function OnboardingPage() {
   }
 
   return (
-    <div className="min-h-screen bg-black relative overflow-hidden flex items-center justify-center px-5 py-10 pt-safe pb-safe">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute top-24 left-1/2 -translate-x-1/2 w-72 h-72 rounded-full bg-[#30d158]/14 blur-[90px]"
-      />
+    <div
+      className="min-h-screen bg-black relative overflow-hidden flex items-center justify-center px-5 py-10 pt-safe pb-safe"
+      style={{
+        backgroundImage:
+          "radial-gradient(circle at 50% 16%, rgba(48, 209, 88, 0.11) 0%, rgba(48, 209, 88, 0) 48%)",
+      }}
+    >
       <form onSubmit={handleSubmit} className="relative w-full max-w-[400px] space-y-6">
         {/* Clean Apple Health-style Header */}
         <div className="text-center space-y-2">
